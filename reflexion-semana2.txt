@@ -1,0 +1,9 @@
+El dominio de la terminal es una habilidad fundamental para cualquier desarrollador de software profesional.
+En primer lugar, la línea de comandos ofrece una velocidad y eficiencia muy superiores a las de cualquier
+interfaz gráfica, permitiendo automatizar tareas repetitivas y gestionar archivos masivos con pocos caracteres.
+Además, la gran mayoría de los servidores en la nube y entornos de producción carecen de entornos visuales,
+por lo que interactuar con ellos requiere obligatoriamente el uso directo de la terminal de comandos.
+Saber navegar de forma fluida por la estructura de directorios facilita una integración directa con Git,
+lo que optimiza el control de versiones y previene la pérdida accidental de código durante el trabajo.
+Finalmente, comprender la lógica de la terminal dota al programador de una mayor autonomía e independencia,
+permitiéndole configurar entornos de desarrollo complejos y resolver problemas de sistema con solvencia.
